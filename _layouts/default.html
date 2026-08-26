@@ -15,14 +15,14 @@
 <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
 <meta name="robots" content="max-snippet:20, max-image-preview:large">
 
-<link rel="icon" href="{{ site.baseurl }}/{{ site.favicon }}">
+<link rel="icon" href="{% if site.favicon contains "://" %}{{ site.favicon }}{% else %}{{ site.cdnurl }}/{{ site.favicon }}{% endif %}">
 
 {% seo %}
 
 {% if page.image %}
 {% else %}
-<meta property="og:image" content="{{ site.baseurl }}/assets/images/google-location-marker.webp" />
-<meta name="twitter:image" content="{{ site.baseurl }}/assets/images/google-location-marker.webp" />
+<meta property="og:image" content="{{ site.cdnurl }}/assets/images/google-location-marker.webp" />
+<meta name="twitter:image" content="{{ site.cdnurl }}/assets/images/google-location-marker.webp" />
 {% endif %}
 
 
@@ -78,7 +78,7 @@
 
     <!-- Begin Logo -->
     <a class="navbar-brand" href="{{ site.baseurl }}/">
-    <img src="{{ site.baseurl }}/{{ site.logo }}" alt="{{ site.name }}">
+    <img src="{% if site.logo contains "://" %}{{ site.logo }}{% else %}{{ site.cdnurl }}/{{ site.logo }}{% endif %}" alt="{{ site.name }}">
     </a>
     <!-- End Logo -->
 
@@ -125,7 +125,7 @@
 
 
 <div class="main-content">
-    {{ content }}
+    {{ content | replace: 'src="/assets/images/', 'src="https://cdn.jsdelivr.net/gh/thekosmix/thekosmix.com@main/assets/images/' | replace: 'src="assets/images/', 'src="https://cdn.jsdelivr.net/gh/thekosmix/thekosmix.com@main/assets/images/' | replace: 'href="/assets/images/', 'href="https://cdn.jsdelivr.net/gh/thekosmix/thekosmix.com@main/assets/images/' | replace: 'href="assets/images/', 'href="https://cdn.jsdelivr.net/gh/thekosmix/thekosmix.com@main/assets/images/' }}
 </div>
 
 {% if site.mailchimp-list %}
@@ -133,7 +133,7 @@
 ================================================== -->
 <div class="alertbar">
 	<div class="container text-center">
-		<span><img src="{{ site.baseurl }}/{{ site.logo }}" alt="{{site.title}}"> &nbsp; Never miss a <b>story</b> from us, subscribe to our newsletter</span>
+		<span><img src="{% if site.logo contains "://" %}{{ site.logo }}{% else %}{{ site.cdnurl }}/{{ site.logo }}{% endif %}" alt="{{site.title}}"> &nbsp; Never miss a <b>story</b> from us, subscribe to our newsletter</span>
         <form action="{{site.mailchimp-list}}" method="post" name="mc-embedded-subscribe-form" class="wj-contact-form validate" target="_blank" novalidate>
             <div class="mc-field-group">
             <input type="email" placeholder="Email" name="EMAIL" class="required email" id="mce-EMAIL" autocomplete="on" required>
