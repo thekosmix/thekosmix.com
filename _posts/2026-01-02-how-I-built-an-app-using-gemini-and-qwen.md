@@ -37,7 +37,7 @@ However, as the project grew, I hit a wall.
 
 The "free tier" of Gemini is generous, but it has its limits.
 1.  **Rate Limits**: As the context window grew (with more files and code), I started hitting rate limits more frequently. Development slowed to a crawl as I waited for quotas to reset.
-2.  **Context Fog**: After a long session with many back-and-forth prompts, some responses became "lazy"—omitting code or hallucinanting imports.
+2.  **Context Fog**: After a long session with many back-and-forth prompts, some responses became "lazy", omitting code or hallucinating imports.
 
 I was stuck. I had a half-baked app and a "Quota Exceeded" error.
 

@@ -46,7 +46,7 @@ For years, running Linux apps on Android has been a niche pursuit, often with li
 ### Looking Ahead
 While the Terminal app is still under development, the progress is promising. Google is actively working on making it user-friendly, with features like automated Debian installation and configuration, settings for disk resizing and port forwarding, and more. Though the initial focus might be on developers, the potential for broader applications is immense. They have also been testing with running UI applications like [Games](https://www.androidauthority.com/android-16-linux-terminal-doom-3521804/) and in future full fledged IDEs. 
 
-The arrival of a Linux Terminal app on Android signals a significant step towards truly versatile mobile computing. It brings us closer to a future where a single Android device can seamlessly blend media consumption, productivity, and the power of a Linux environment, all while being incredibly cost-effective. Keep an eye on Android updates – the future of mobile computing is looking very exciting!
+The arrival of a Linux Terminal app on Android signals a significant step towards truly versatile mobile computing. It brings us closer to a future where a single Android device can seamlessly blend media consumption, productivity, and the power of a Linux environment, all while being incredibly cost-effective. Keep an eye on Android updates - the future of mobile computing is looking very exciting!
 
 ### Not everything is shiny
 **Desktop experience on Android:** Since it still is in development phase and the desktop experience is not so streamlined on Android, you might need to tweak some developer options to create a better desktop experience.

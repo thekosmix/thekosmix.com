@@ -64,6 +64,10 @@ Optimizing for LLM-based search and generative engines (ChatGPT Search, Perplexi
 - **Citations and Statistics**: Include relevant statistics, quotes from authoritative sources, and link out to high-quality references. Generative engines look for verifiable facts to ground their responses.
 - **Clear Tone and Formatting**: Maintain an authoritative, objective tone. Use bolding to highlight key terms and concepts, making it easier for AI parsers to extract semantic meaning.
 
+## Writing & Punctuation Style
+
+- **No Em-Dashes or En-Dashes**: Do not use typographic em-dashes (`U+2014`) or en-dashes (`U+2013`) in prose. Use standard hyphens (`-`) or meaningful punctuation (commas, colons, semicolons, or periods) instead.
+
 ## Content Formatting Checklist
 
 - [ ] File named correctly (`YYYY-MM-DD-slug.md`)
@@ -72,3 +76,4 @@ Optimizing for LLM-based search and generative engines (ChatGPT Search, Perplexi
 - [ ] Direct answers provided for question-based headings
 - [ ] Unique insights or personal experiences included
 - [ ] Alt text added for all images
+- [ ] No em-dashes or en-dashes used in prose
